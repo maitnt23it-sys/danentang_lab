@@ -1,0 +1,5 @@
+npm install
+npx expo install --fix
+TypeScript: Restart TS Server
+
+npx expo start -c
